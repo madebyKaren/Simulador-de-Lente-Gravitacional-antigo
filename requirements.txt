@@ -1,0 +1,10 @@
+# Dependências do simulador, com as versões do ambiente em que os resultados
+# do TCC foram obtidos (ver docs/evidencias_tecnicas.json).
+numpy==2.5.3
+astropy==8.0.1
+PyQt6==6.11.0
+pyqtgraph==0.14.0
+scipy==1.18.1   # exigida pelo Astropy no cálculo das distâncias (scipy.special)
+
+# Geração dos gráficos dos resultados (docs/gerar_graficos.py)
+matplotlib==3.11.2
